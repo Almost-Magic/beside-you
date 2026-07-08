@@ -1,95 +1,87 @@
-# BesideYou 🌿
+# BesideYou
 
-**A companion for the cancer journey. Free, private, and always here.**
+BesideYou is a free, private browser tool for people living with cancer and for the carers helping them day to day.
 
-BesideYou is a free, open-source tool for cancer patients and their carers. It runs entirely in your browser — no server, no accounts, no tracking, no exceptions. We literally cannot see your data.
+It runs entirely in the browser. There is no server, no account, no tracking, and no external database.
 
-## What it does
+## What this is
 
-- **Symptom Tracker** — Log how you're feeling, with severity and notes. Bring clearer notes to your doctor.
-- **Medication Manager** — Keep all your medications, doses, and questions in one place.
-- **Appointment Hub** — Questions for the doctor, pre-visit preparation, post-visit notes.
-- **Good Days Jar** — Collect small moments of light. Revisit them on hard days.
-- **Moments of Peace** — Breathing exercises and grounding techniques.
-- **Private Journal** — A space for your thoughts. No one sees this but you.
-- **Daily Check-in** — A few gentle questions about how things are going. Skip anything you like.
-- **Carer Handoff** — Summarise the shift for the next carer. The hardest part of caregiving is the handoff.
-- **Medical Glossary** — 40+ terms explained in plain language (expandable).
-- **Australian Resources** — Crisis lines, support services, financial help. All free.
-- **Crisis Support** — Emergency numbers, helplines, and breathing exercises. Always accessible.
+BesideYou is a practical companion for notes, appointments, medication lists, symptom logs, gentle check-ins, and carer handoffs.
+
+It is not medical advice, diagnosis, treatment, therapy, crisis care, emergency support, or a replacement for a clinical record. Bring important symptoms and decisions to your care team.
+
+## Who it helps
+
+- a patient trying to keep track of questions and symptoms;
+- a carer handing over useful notes to another carer;
+- a family member who wants calmer appointment preparation;
+- a community contributor who wants to adapt support resources for a local region.
+
+## What you can do now
+
+- log symptoms and notes;
+- keep medication questions in one place;
+- prepare for an appointment;
+- save a good moment for a hard day;
+- write a private journal note;
+- make a carer handoff;
+- export an encrypted backup file.
 
 ## Privacy
 
-Everything runs in your browser. There is no server. There is no database. There is no tracking.
+Your data lives in your browser local storage. You can export an encrypted `.besideyou` backup and import it on another device. The backup uses a passphrase you choose. If you clear browser data without a backup, the local data is gone.
 
-Your data lives in your browser's local storage. You can export an encrypted backup (`.besideyou` file) and import it on another device. The encryption uses AES-256 with a passphrase you choose. Without your passphrase, no one can read it — including us.
-
-If you clear your browser data, your data is gone — unless you saved a backup. That's the point.
-
-## Running locally
-
-```
-git clone https://github.com/almost-magic/beside-you.git
-cd beside-you
-# Open index.html in your browser. That's it.
-```
-
-No build step. No npm install. No dependencies to manage. Just HTML, CSS, and JavaScript.
-
-## Create a version for your community
-
-BesideYou was built in Australia. Cancer doesn't respect borders, and neither should support.
-
-### Fork for your country
-1. Fork this repo
-2. Edit `data.js` — change crisis numbers, resources, and helplines
-3. Enable GitHub Pages in your repo settings
-4. Your version is live
-
-### Fork for a specific cancer type
-1. Fork this repo
-2. Edit `data.js` — add cancer-specific glossary terms, symptom suggestions, and resources
-3. Adjust the welcome text and suggested prompts
-4. Enable GitHub Pages
-
-### Translate BesideYou
-1. Fork this repo
-2. Translate the text in `index.html` and `data.js`
-3. **Tone matters.** This is not a technical document — it's a companion for people who are scared. Translate with care.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidance.
-
-## Architecture
-
-```
-index.html    — All screens and modals (single page application)
-style.css     — All styling (dark/light theme, responsive)
-data.js       — All content (glossary, resources, crisis numbers)
-app.js        — All logic (state, rendering, export/import encryption)
-```
-
-No framework. No build tools. No server. Everything a contributor needs to understand is in four files.
-
-## What this is not
-
-- **Not medical advice.** BesideYou does not diagnose, treat, or recommend. Always talk to your care team.
-- **Not a medical record.** This does not replace clinical documentation.
-- **Not a social network.** Your data stays on your device.
-- **Not a business.** There is no premium tier, no ads, no data collection. This is a gift.
+Do not enter emergency information that someone else must receive automatically. BesideYou does not monitor you, alert anyone, or contact services.
 
 ## Safety
 
-BesideYou should not be used in emergencies. If you or someone you care for is in danger, call **000** (Australia) or your local emergency number.
+If you or someone nearby is in immediate danger, call your local emergency number now.
 
-Crisis support is available 24/7:
-- **Lifeline:** 13 11 14
-- **Cancer Council:** 13 11 20
-- **Beyond Blue:** 1300 22 4636
+Australia:
+
+- Emergency: 000
+- Lifeline: 13 11 14
+- Cancer Council: 13 11 20
+- Beyond Blue: 1300 22 4636
+
+For other countries, use local emergency services or a local crisis line. A public directory is available at `findahelpline.com`.
+
+## Run locally
+
+```bash
+git clone https://github.com/Almost-Magic/beside-you.git
+cd beside-you
+```
+
+Open `index.html` in a browser. There is no build step.
+
+## Public demo
+
+Public GitHub Pages evidence was checked unauthenticated on 2026-07-04:
+
+- `https://almost-magic.github.io/beside-you/`
+
+This confirms a reachable page, not release readiness. Review medical wording, regional resource accuracy, licence, privacy behaviour, browser QA, and export/import proof before public promotion.
+
+## Architecture
+
+```text
+index.html    all screens and modals
+style.css     dark/light theme and responsive styles
+data.js       glossary, resources, and crisis numbers
+app.js        state, rendering, export/import, and encryption
+```
+
+## Contributing
+
+Good first issues:
+
+- check regional support numbers for a specific country;
+- add clear tests or manual QA notes for encrypted export/import;
+- improve glossary wording with clinician review;
+- add accessibility checks for keyboard navigation and mobile layout;
+- create a short contributor guide for local resource updates.
 
 ## Licence
 
-MIT — do whatever you want with it. If it helps one person, it was worth building.
-
----
-
-*A gift from [Almost Magic Tech Lab](https://almostmagic.au) · Sydney*
+MIT. See [LICENSE](LICENSE).
