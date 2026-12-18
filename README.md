@@ -61,7 +61,7 @@ Public GitHub Pages evidence was checked unauthenticated on 2026-07-04:
 
 - `https://almost-magic.github.io/beside-you/`
 
-This confirms a reachable page, not release readiness. Review medical wording, regional resource accuracy, licence, privacy behaviour, browser QA, and export/import proof before public promotion.
+This confirms a reachable page, not release readiness. Review medical wording, regional resource accuracy, privacy behaviour, browser QA, and export/import proof before public promotion.
 
 ## Architecture
 
@@ -84,4 +84,13 @@ Good first issues:
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+BesideYou is **source-available for non-commercial use**. It is not an OSI open-source licence, because commercial use is not permitted.
+
+- **Software** (HTML, CSS, JavaScript and configuration): [PolyForm Noncommercial License 1.0.0](LICENSE). Free to use, change and share for any non-commercial purpose, including personal use and use by charitable, educational, public health, and government organisations.
+- **Content** (the glossary, resource descriptions, crisis-line descriptions and reflective phrases in `data.js`, and the written guides in this repository): [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE-CONTENT](LICENSE-CONTENT). Names, phone numbers and links of third-party support organisations belong to those organisations.
+
+Commercial use of either needs a separate written licence from Almost Magic Tech Lab.
+
+### Earlier versions
+
+Versions of BesideYou published up to and including commit `e0096d3` were released under the MIT License. MIT grants already made for those versions cannot be withdrawn, so anyone who received those versions keeps their MIT rights to them. From this change onward, new versions are offered under the terms above.

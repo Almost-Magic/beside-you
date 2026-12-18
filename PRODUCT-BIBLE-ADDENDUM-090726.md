@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Beside You is an open-source wellness companion for calm, non-clinical support and reflective self-guided use.
+Beside You is a source-available (PolyForm Noncommercial 1.0.0) wellness companion for calm, non-clinical support and reflective self-guided use.
 
 ## Repository Package
 

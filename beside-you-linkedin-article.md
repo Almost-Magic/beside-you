@@ -16,7 +16,7 @@ That gap isn't a medical problem. It's an organisational one. And it's solvable.
 
 ## So I built something
 
-**BesideYou** is a free, open-source companion for the cancer journey. It runs entirely in your browser. No accounts, no sign-up, no data collection, no server. We literally cannot see your data — and I mean that architecturally, not as a privacy promise. There is no server to send it to.
+**BesideYou** is a free, source-available companion for the cancer journey. It runs entirely in your browser. No accounts, no sign-up, no data collection, no server. We literally cannot see your data — and I mean that architecturally, not as a privacy promise. There is no server to send it to.
 
 It does a few things quietly and well:
 
@@ -30,7 +30,7 @@ It's not medical advice. It doesn't diagnose or recommend. It doesn't replace yo
 
 It's a notebook. A companion. A place to put things so they don't fall through the cracks when you're exhausted, frightened, or both.
 
-## Why open source matters here
+## Why open source code matters here
 
 I built BesideYou in Australia, so it has Australian crisis numbers and resources. But cancer doesn't respect borders.
 
@@ -54,4 +54,4 @@ That's enough.
 
 ---
 
-*Mani Padisetti is the founder of [Almost Magic Tech Lab](https://almostmagic.au), an AI-native consultancy in Sydney. BesideYou was built as an open-source gift — no ads, no data collection, no premium tier. MIT licence. Because some things shouldn't have a business model.*
+*Mani Padisetti is the founder of [Almost Magic Tech Lab](https://almostmagic.au), an AI-native consultancy in Sydney. BesideYou was built as a free, source-available gift for non-commercial use — no ads, no data collection, no premium tier. PolyForm Noncommercial 1.0.0 licence. Because some things shouldn't have a business model.*
